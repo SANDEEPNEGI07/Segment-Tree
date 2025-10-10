@@ -37,5 +37,3 @@ It is commonly used for problems like **range sum**, **range minimum/maximum**, 
 
 ---
 
-## How it is different from prefix sum?
-
